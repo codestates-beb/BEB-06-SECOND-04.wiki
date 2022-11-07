@@ -1,4 +1,4 @@
-### 📍&nbsp;README [Link](https://github.com/codestates-beb/BEB-06-SECOND-04/)
+### 📍&nbsp;README   [Link](https://github.com/codestates-beb/BEB-06-SECOND-04/)
 <br />
 
 
@@ -19,17 +19,15 @@
 
 ### 📞&nbsp;Server API Docs.
 <p align="center">
-  <img src='https://github.com/codestates-beb/BEB-06-SECOND-04/blob/main/.github/API/1_usersPostAPI.png" width="800" />
-  <img src='https://github.com/codestates-beb/BEB-06-SECOND-04/blob/main/.github/API/2_commentContractAPI.png" width="800" />
+  <img src='https://github.com/codestates-beb/BEB-06-SECOND-04/blob/main/.github/API/1_usersPostAPI.png' width="800" />
+  <img src='https://github.com/codestates-beb/BEB-06-SECOND-04/blob/main/.github/API/2_commentContractAPI.png' width="800" />
 </p>
 <br />
 <br /> 
 
- ---
+---
 > ### 📦&nbsp;Version 
 ---
-<br />
-
 ## Client <br />
 
 <img src="https://img.shields.io/badge/React ^18.2.0-61DAFB?style=for-the-badge&logo=React&logoColor=white"> <br/>
@@ -48,3 +46,4 @@
 <img src="https://img.shields.io/badge/Sequelize ^6.25.3-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white"><br/>
 <img src="https://img.shields.io/badge/Sequelize_cli ^6.5.2-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white"><br/>
 <img src="https://img.shields.io/badge/axios ^1.1.3-5A29E4?style=for-the-badge&logo=axios&logoColor=white"><br/>
+
