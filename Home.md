@@ -28,7 +28,7 @@
 ---
 > ### 📦&nbsp;Version 
 ---
-## Client <br />
+* ### Client <br />
 
 <img src="https://img.shields.io/badge/React ^18.2.0-61DAFB?style=for-the-badge&logo=React&logoColor=white"> <br/>
 <img src="https://img.shields.io/badge/Redux ^4.2.0-764ABC?style=for-the-badge&logo=Redux&logoColor=white"><br/>
@@ -37,7 +37,7 @@
 <img src="https://img.shields.io/badge/React_Router_dom ^6.4.2-CA4245?style=for-the-badge&logo=React Router&logoColor=white"><br/>
 <img src="https://img.shields.io/badge/axios ^1.1.3-5A29E4?style=for-the-badge&logo=axios&logoColor=white"><br/>
 
-## Server <br />
+* ### Server <br />
 
 <img src="https://img.shields.io/badge/Express ^4.16.1-000000?style=for-the-badge&logo=Express&logoColor=white"><br/>
 <img src="https://img.shields.io/badge/Web3.js ^1.8.0-F16822?style=for-the-badge&logo=Web3.js&logoColor=white"><br/>
